@@ -1,0 +1,14 @@
+{
+  "grade_system": "Grade System",
+  "students": "Students",
+  "classes": "Classes",
+  "add_grade": "Add Grade",
+  "class": "Class",
+  "view": "View",
+  "search_by_name_or_class": "Search by name or class...",
+  "select_student": "Select student",
+  "select_subject": "Select subject",
+  "enter_grade_from_1_to_5": "Enter grade from 1 to 5",
+  "logout": "Logout",
+  "login": "Login"
+}

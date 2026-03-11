@@ -1,0 +1,14 @@
+{
+  "grade_system": "Baho tizimi",
+  "students": "Talabalar",
+  "classes": "Sinflar",
+  "add_grade": "Baho qo'shing",
+  "class": "Sinf",
+  "view": "Ko‘rish",
+  "search_by_name_or_class": "Ism yoki sinf bo'yicha qidirish...",
+  "select_student": "Talaba tanlash",
+  "select_subject": "Dars tanlash",
+  "enter_grade_from_1_to_5": "1 dan 5 gacha baho kiriting",
+  "logout": "Chiqish",
+  "login": "Tizimga kirish"
+}
