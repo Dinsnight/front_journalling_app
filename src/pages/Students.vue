@@ -24,7 +24,7 @@ const filteredStudent = computed(()=>{
 
 <template>
     <div class="container mt-4">
-        <h1 class="mb-4 text-center">Students</h1>
+        <h1 class="mb-4 text-center">{{ $t("students") }}</h1>
         <input
             v-model="search"
             ref="inputRef"
@@ -35,9 +35,9 @@ const filteredStudent = computed(()=>{
             <li v-for="student in filteredStudent" :key="student.id" class="list-group-item d-flex justify-content-between align-items-start flex-column flex-md-row">
                 <div class="student-info">
                     <p class="mb-1"><i class="bi bi-person-fill me-2 text-secondary"></i><strong>{{student.name}}</strong></p>
-                    <p class="mb-0"><i class="bi bi-briefcase me-2 text-secondary"></i>Class: {{student.classRoom?.name}}</p>
+                    <p class="mb-0"><i class="bi bi-briefcase me-2 text-secondary"></i>{{ $t("class") }}: {{student.classRoom?.name}}</p>
                 </div>
-                <router-link :to="`/students/${student.id}`" class="btn btn-sm btn-outline-primary mt-2 mt-md-0">View</router-link>
+                <router-link :to="`/students/${student.id}`" class="btn btn-sm btn-outline-primary mt-2 mt-md-0">{{ $t("view") }}</router-link>
             </li>
         </ul>
     </div>

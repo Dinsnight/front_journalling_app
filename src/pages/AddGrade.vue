@@ -41,14 +41,14 @@ const addGrade = async () => {
     <div class="container mt-5">
         <div class="card shadow-lg p-4">
 
-            <h2 class="mb-4 text-center">➕ Add Grade</h2>
+            <h2 class="mb-4 text-center">➕ {{ $t("add_grade") }}</h2>
 
             <div class="mb-3 input-group">
         <span class="input-group-text bg-light border-1">
           <i class="bi bi-person-fill text-secondary"></i>
         </span>
                 <select v-model="student" class="form-select">
-                    <option disabled value="">Select student</option>
+                    <option disabled value="">{{ $t("select_student") }}</option>
                     <option
                         v-for="st in studentStore.state.students"
                         :key="st.id"
@@ -64,7 +64,7 @@ const addGrade = async () => {
           <i class="bi bi-journal-bookmark-fill text-secondary"></i>
         </span>
                 <select v-model="subject" class="form-select">
-                    <option disabled value="">Select subject</option>
+                    <option disabled value="">{{ $t("select_subject") }}</option>
                     <option
                         v-for="s in subjectStore.subjects"
                         :key="s.id"
@@ -101,7 +101,7 @@ const addGrade = async () => {
             </div>
 
             <button class="btn btn-success w-100" @click="addGrade">
-                ➕ Add Grade
+                ➕ {{ $t("add_grade") }}
             </button>
 
         </div>

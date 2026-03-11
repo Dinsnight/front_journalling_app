@@ -22,7 +22,7 @@ const login = async () =>{
 
 <template>
     <div class="container mt-5" style="max-width: 400px;">
-        <h1 class="mb-4 text-center">Login</h1>
+        <h1 class="mb-4 text-center">{{ $t("login") }}</h1>
 
         <div class="mb-3 input-group">
       <span class="input-group-text bg-light border-1">
@@ -48,7 +48,7 @@ const login = async () =>{
             />
         </div>
 
-        <button class="btn btn-primary w-100" @click="login">Login</button>
+        <button class="btn btn-primary w-100" @click="login">{{ $t("login")}}</button>
     </div>
 </template>
 

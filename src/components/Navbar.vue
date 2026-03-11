@@ -1,5 +1,6 @@
 <script setup>
 import { useRouter } from "vue-router"
+import LanguageSellect from "@/components/LanguageSellect.vue";
 
 const router = useRouter()
 
@@ -14,7 +15,7 @@ const logout = () => {
         <div class="container">
 
             <router-link class="navbar-brand fw-bold" to="/">
-                🎓 Grade System
+                🎓  {{ $t("grade_system") }}
             </router-link>
 
             <button
@@ -32,30 +33,33 @@ const logout = () => {
                     <li class="nav-item">
                         <router-link class="nav-link" to="/students">
                             <i class="bi bi-people-fill me-1"></i>
-                            Students
+                            {{ $t("students") }}
                         </router-link>
                     </li>
 
                     <li class="nav-item">
                         <router-link class="nav-link" to="/">
                             <i class="bi bi-journal-bookmark-fill me-1"></i>
-                            Classes
+                            {{ $t("classes") }}
                         </router-link>
                     </li>
 
                     <li class="nav-item">
                         <router-link class="nav-link" to="/add-grade">
                             <i class="bi bi-pencil-square me-1"></i>
-                            Add Grade
+                            {{ $t("add_grade") }}
                         </router-link>
                     </li>
 
                 </ul>
 
-                <button class="btn btn-danger" @click="logout">
+                <button class="btn btn-danger mt-2" @click="logout">
                     <i class="bi bi-box-arrow-right me-1"></i>
-                    Logout
+                    {{ $t("logout") }}
                 </button>
+                <div class="my-4">
+                    <LanguageSellect/>
+                </div>
 
             </div>
         </div>

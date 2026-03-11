@@ -16,7 +16,7 @@ onMounted(()=>{
 
 <template>
     <div class="container mt-4">
-        <h1 class="mb-4">Classes</h1>
+        <h1 class="mb-4">{{ $t("classes") }}</h1>
         <ul class="list-group">
             <li v-for="c in classes" :key="c.id" class="list-group-item d-flex flex-column">
                 <h5>
